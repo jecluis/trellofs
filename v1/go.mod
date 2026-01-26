@@ -1,4 +1,4 @@
-module github.com/jecluis/trellofs/src
+module github.com/jecluis/trellofs/v1
 
 go 1.17
 

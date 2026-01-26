@@ -16,9 +16,9 @@ import (
 	"os/user"
 	"strconv"
 
-	"github.com/jecluis/trellofs/src/config"
-	"github.com/jecluis/trellofs/src/fs"
-	"github.com/jecluis/trellofs/src/trello"
+	"github.com/jecluis/trellofs/v1/config"
+	"github.com/jecluis/trellofs/v1/fs"
+	"github.com/jecluis/trellofs/v1/trello"
 
 	"github.com/jacobsa/fuse"
 )

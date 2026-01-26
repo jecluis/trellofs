@@ -14,7 +14,7 @@ import (
 	"log"
 	"os"
 
-	"github.com/jecluis/trellofs/src/trello"
+	"github.com/jecluis/trellofs/v1/trello"
 
 	"github.com/jacobsa/fuse"
 	"github.com/jacobsa/fuse/fuseops"
