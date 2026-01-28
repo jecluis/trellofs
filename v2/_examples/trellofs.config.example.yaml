@@ -1,0 +1,6 @@
+version: 2
+auth:
+  # obtained by creating a new power-up's API keys, at
+  #   https://trello.com/power-ups/admin/
+  api-key: <APIKEY>
+  secret: <SECRET>

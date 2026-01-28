@@ -1,0 +1,6 @@
+cmd/fs.go:76:16: Error return value of `f.Close` is not checked (errcheck)
+		defer f.Close()
+		             ^
+cmd/fs.go:50:1: File is not properly formatted (golines)
+	fsMountCmd.Flags().BoolP("create", "c", false, "Create destination directory if it doesn't exist asdqwe dasdasd asd asd asd asd asd ")
+^
