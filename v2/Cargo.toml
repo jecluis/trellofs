@@ -1,0 +1,74 @@
+[package]
+name = "trellofs"
+version = "0.1.0"
+edition = "2024"
+authors = ["Joao Eduardo Luis <joao@abysmo.tech>"]
+description = "The Trello POSIX filesystem that everyone always knew they didn't want or need."
+license = "GPL-3.0-or-later"
+readme = "README.md"
+repository = "https://github.com/jecluis/trellofs"
+keywords = ["fuse", "trello", "filesystem"]
+categories = ["filesystem"]
+
+[dependencies]
+# FUSE
+fuser = "0.16"
+
+# Async & HTTP
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.13", features = ["json", "query"] }
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yaml = "0.9"
+
+# Caching
+moka = { version = "0.12", features = ["future"] }
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Secrets handling
+secrecy = { version = "0.10", features = ["serde"] }
+
+# Logging & CLI
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+clap = { version = "4", features = ["derive"] }
+
+# Time handling
+chrono = { version = "0.4", features = ["serde"] }
+
+# For unique inode generation
+once_cell = "1"
+
+# System interfaces
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+tokio-test = "0.4"
+
+[lints.rust]
+unsafe_code = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }
+enum_glob_use = "deny"
+# Allow some pedantic lints that are too noisy
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+must_use_candidate = "allow"
+module_name_repetitions = "allow"
+# Allow common casting patterns in filesystem code
+cast_possible_truncation = "allow"
+cast_possible_wrap = "allow"
+cast_sign_loss = "allow"
+# Allow underscore bindings when required by trait signatures
+used_underscore_binding = "allow"
+# Allow wildcard imports for model re-exports
+wildcard_imports = "allow"
+# Allow needless pass by value for consistency with existing APIs
+needless_pass_by_value = "allow"

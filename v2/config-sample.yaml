@@ -1,0 +1,34 @@
+# TrelloFS Configuration File
+# Copy this file to trellofs.config.yaml and fill in your credentials
+
+version: 2
+
+# Authentication settings for Trello API
+# Obtain your API key and token from: https://trello.com/app-key
+auth:
+  # Your Trello API key (optional if using only token-based auth)
+  api_key: "your_api_key_here"
+
+  # Your Trello API token (required)
+  # Generate a token at: https://trello.com/1/authorize?expiration=never&scope=read,write&response_type=token&key=YOUR_API_KEY
+  token: "your_token_here"
+
+# Cache settings to reduce API calls
+cache:
+  # Time-to-live for cached items in seconds (default: 300 = 5 minutes)
+  ttl_seconds: 300
+
+  # Maximum number of items to keep in cache (default: 10000)
+  max_items: 10000
+
+# Filesystem behavior settings
+filesystem:
+  # Show hidden metadata files (.metadata) in directory listings (default: true)
+  show_metadata_files: true
+
+  # File extension for card description files (default: "md")
+  description_extension: "md"
+
+  # Whether the filesystem is read-only (default: true)
+  # WARNING: Write support is experimental
+  read_only: true

@@ -1,0 +1,19 @@
+# Temporary and research directories
+_tmp/
+_research/
+
+# Dependencies and build artifacts
+v1/target/
+v2/target/
+node_modules/
+
+# Git
+.git/
+
+# IDE
+.zed/
+.vscode/
+.idea/
+
+# Logs
+*.log

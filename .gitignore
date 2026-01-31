@@ -1,0 +1,7 @@
+/trellofs.config.yaml
+
+# ignore all directories that start with an underscore.
+# these will be considered temporary, not to be committed.
+_*/
+
+.zed/
